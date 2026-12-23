@@ -19,8 +19,7 @@ Orders	99,441
 Period	2016-09-04 to 2018-10-17
 States covered	27
 
-The data looks like the public Olist Brazilian e-commerce dataset. [Add the source link and citation here before publishing.]
-
+The data looks like the public Olist Brazilian e-commerce dataset.
 Note: customer_id is generated per order, so unique people are counted with customer_unique_id.
 
 
@@ -60,18 +59,7 @@ Review delivery estimates for those states. Orders there arrive far ahead of the
 Plan inventory and campaigns around the Nov 2017 peak and the afternoon ordering window.
 SQL techniques used
 
-Multi-table joins, CTEs, window functions (LEAD), CASE bucketing, date functions (EXTRACT, DATE_DIFF), COUNT(DISTINCT ...), and aggregation with GROUP BY.
-
-How to run
-Create a BigQuery dataset (I used TARGET_SQL) and load the eight CSV files as tables.
-Open sql/queries.sql and replace your-project with your own project ID.
-Run the queries in order. Each one is labelled with the question it answers.
-Repo structure
-.
-├── README.md
-├── sql/
-│   └── queries.sql
-└── screenshots/       
+Multi-table joins, CTEs, window functions (LEAD), CASE bucketing, date functions (EXTRACT, DATE_DIFF), COUNT(DISTINCT ...), and aggregation with GROUP BY.      
 
 Limitations
 2016 and 2018 are partial years (Sep-Dec 2016, Jan-Oct 2018), so monthly totals across years mix years with different coverage.
